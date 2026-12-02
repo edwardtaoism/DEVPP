@@ -1,4 +1,4 @@
-candidate_id,source_agent_id,type,cost,carbon,umax,rlimit,cost_multiplier,rlimit_multiplier,perturbed_second_variable,source_type
+﻿candidate_id,source_agent_id,type,cost,carbon,umax,rlimit,cost_multiplier,rlimit_multiplier,perturbed_second_variable,source_type
 candidate_00000,29.0,2,0.12245609567058659,0.0,0.0,1441.3689815040816,4.08186985568622,1.4413689815040815,rlimit,2
 candidate_00001,29.0,2,0.12407124061930813,0.0,0.0,3423.993073140151,4.135708020643604,3.423993073140151,rlimit,2
 candidate_00002,29.0,2,0.0053659508363641025,0.0,0.0,1790.6915004054204,0.17886502787880343,1.7906915004054202,rlimit,2
